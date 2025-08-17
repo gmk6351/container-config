@@ -1,0 +1,5 @@
+[Unit]
+Description=Pi-hole configuration
+
+[Volume]
+VolumeName=pihole-config
